@@ -1,0 +1,72 @@
+################################################################################
+# ______      _       _       _   _       
+#|___  /     | |     | |     | | | |       
+#   / / _   _| | ___ | | ___ | |_| |_ ___  
+#  / / | | | | |/ _ \| |/ _ \| __| __/ _ \ 
+#./ /__| |_| | | (_) | | (_) | |_| || (_) |
+#\_____/\__, |_|\___/|_|\___/ \__|\__\___/ 
+#        __/ |                             
+#       |___/  
+#
+# ZyloLotto – Konfigurationsdatei
+# ZyloLotto – Configuration File
+# Version: 1.0.3
+################################################################################
+
+# Spracheinstellungen / Language Settings
+language: en_US
+  # en_US , de_DE
+
+################################################################################
+# Beschreibung / Description
+################################################################################
+#en_US: 
+#    ZyloLotto is a lottery system for your Minecraft server.
+#    Players buy tickets, drawings happen automatically,
+#    and payouts are calculated using your configured jackpot share percentages.
+#de_DE: 
+#    ZyloLotto ist ein Lotto-System für deinen Minecraft-Server.
+#    Spieler kaufen Tickets, die Ziehung findet automatisch statt,
+#    und Gewinne werden basierend auf den konfigurierten Prozentwerten aus dem Jackpot berechnet.
+#
+################################################################################
+# Ticket Einstellungen / Ticket Settings
+################################################################################
+ticket_price: 100
+# DE: Preis eines Tickets in Ingame-Währung
+# EN: Price of one ticket in in-game currency
+
+# Maximale Anzahl Tickets pro Spieler (0 = unbegrenzt)
+# 0 = unlimited, any positive integer = max tickets per player
+max_tickets: 0
+
+################################################################################
+# Jackpot-Einstellungen / Jackpot Settings
+################################################################################
+jackpot_autofill: 0
+# DE: Automatischer Basisjackpot (0 = aus)
+# EN: Automatic base jackpot (0 = off)
+rollback_enabled: true
+# DE: Jackpot-Rollback aktivieren (Restsumme nach Gewinnverlosung geht in nächsten Jackpot)
+# EN: Enable jackpot rollback (remaining amount after payout goes into next jackpot)
+
+################################################################################
+# Auszahlungsprozente / Payout Percentages
+################################################################################
+payout:
+  two_correct_percent: 0.01
+  # DE: 2 Richtige → 1%
+  # EN: 2 correct → 1%
+
+  three_correct_percent: 0.05
+  # DE: 3 Richtige → 5%
+  # EN: 3 correct → 5%
+
+  four_correct_percent: 0.15
+  # DE: 4 Richtige → 15%
+  # EN: 4 correct → 15%
+
+  five_correct_percent: 0.80
+  # DE: 5 Richtige → 80%
+  # EN: 5 correct → 80%
+

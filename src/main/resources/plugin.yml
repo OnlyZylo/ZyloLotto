@@ -1,0 +1,27 @@
+name: ZyloLotto
+version: 1.0.1
+main: net.onlyzylo.zylolotto.ZyloLotto
+api-version: 1.21
+depend: [Vault, LuckPerms]
+commands:
+  lotto:
+    description: Öffnet die Lotto-GUI
+    usage: /lotto
+  lottodraw:
+    description: Führt die Lotto-Ziehung durch
+    usage: /lottodraw
+    permission: zylolotto.draw
+  lottotest:
+    description: Testet eine Lotto-Ziehung
+    usage: /lottotest <5-stellige Zahl>
+    permission: zylolotto.test
+permissions:
+  zylolotto.admin:
+    description: Gibt Zugriff auf das Admin-Menü
+    default: op
+  zylolotto.draw:
+    description: Erlaubt das Durchführen einer Lotto-Ziehung
+    default: op
+  zylolotto.test:
+    description: Erlaubt das Testen einer Lotto-Ziehung
+    default: op

@@ -1,0 +1,133 @@
+# GUI Titles
+gui:
+  main: "§6§lLottery"
+  ticket: "§6§lYour Tickets - Page {page}"
+  draw_history: "§6§lDraw History - Page {page}"
+  winners: "§6§lRecent Winners - Page {page}"
+  admin: "§4§lAdmin Menu"
+  player_tickets: "§6§lPlayer Tickets - Page {page}"
+  player_ticket_detail: "§6§lTickets of {player} - Page {page}"
+
+# Button Titles and Lore
+button:
+  buy_ticket:
+    title: "§a§lBuy Ticket"
+    lore:
+      - "§7Click to buy a ticket (§a{ticket_price}$§7)"
+    lotto_status: "§7Lottery status: {lotto_status}"
+  my_tickets:
+    title: "§e§lYour Tickets"
+    lore:
+      - "§7Click to view your tickets"
+  balance:
+    title: "§b§lYour Balance"
+    lore:
+      - "§7Current balance: §a{balance}$"
+  last_win:
+    title: "§b§lLast Winning Numbers"
+    lore:
+      - "§7Click for draw history"
+  last_winners:
+    title: "§6§lRecent Winners"
+    lore:
+      - "§7Click to see recent winners"
+  jackpot:
+    title: "§6§lJackpot"
+    lore:
+      - "§7Current pot: §6{jackpot}$"
+  admin:
+    title: "§4§lAdmin Menu"
+  close:
+    title: "§c§lClose"
+  back:
+    title: "§c§lBack"
+  previous_page:
+    title: "§a§lPrevious Page"
+  next_page:
+    title: "§a§lNext Page"
+  lotto_test:
+    title: "§e§lLottery Test"
+  lotto_draw:
+    title: "§c§lLottery Draw"
+  auto_draw_toggle:
+    title_on: "§a§lAuto Draw: ON"
+    title_off: "§c§lAuto Draw: OFF"
+  auto_draw_time:
+    title: "§6§lAuto Draw Time"
+    lore:
+      - "§7Current time: §e{interval} minutes"
+  player_tickets:
+    title: "§6§lPlayer Tickets"
+    lore:
+      - "§7Click to view all player tickets"
+  delete_all_tickets:
+    title: "§c§lDelete All Player Tickets"
+  delete_win_numbers:
+    title: "§b§lDelete Winning Numbers"
+  delete_winners:
+    title: "§e§lDelete Recent Winners"
+  set_jackpot:
+    title: "§6§lSet Jackpot"
+    lore:
+      - "§7Current jackpot: §e{current_pot}$"
+  set_ticket_price:
+    title: "§6§lSet Ticket Price"
+    lore:
+      - "§7Current price: §e{ticket_price}$"
+  set_jackpot_autofill:
+    title: "§6§lSet Jackpot Autofill"
+    lore:
+      - "§7Current autofill: §e{autofill}$"
+  rollback_toggle:
+    title_on: "§a§lRollback: ON"
+    title_off: "§c§lRollback: OFF"
+  ticket:
+    title: "§a§lTicket {number}"
+    lore:
+      numbers: "§7Numbers: §e{numbers}"
+      delete: "§c§lClick to delete"
+  set_max_tickets:
+    title: "§6§lSet Max Tickets"
+    lore:
+      - "§7Current: {current_limit}"
+
+# Chat Messages
+message:
+  no_tickets: "§cThere are no tickets to draw!"
+  no_draw_yet: "No draw yet"
+  ticket_purchased: "§aTicket purchased! §7§o({ticket_price}$ was deducted from your account) §aYour lottery numbers: §e{numbers}"
+  win_notification: "§aCongratulations! You won §e{payout}$§a! Your winning numbers: §e{numbers}"
+  not_enough_money: "§cYou don't have enough money for a ticket!"
+  invalid_input: "§cInvalid input. Please enter a valid number."
+  ticket_deleted: "§aTicket deleted."
+  all_tickets_deleted: "§aAll player tickets have been deleted."
+  win_numbers_deleted: "§aThe last winning numbers have been deleted."
+  winners_deleted: "§aThe last winners have been deleted."
+  auto_draw_enabled: "§aAuto draw has been §aenabled."
+  auto_draw_disabled: "§aAuto draw has been §cdisabled."
+  rollback_enabled: "§aRollback has been §aenabled."
+  rollback_disabled: "§aRollback has been §cdisabled."
+  jackpot_set: "§aJackpot has been set to §e{amount}$ §a(current jackpot: §e{current_pot}$§a)"
+  ticket_price_set: "§aTicket price has been set to {price}$."
+  autofill_set: "§aJackpot autofill has been set to §e{amount}$ §a."
+  draw_time_set: "§aAuto draw time has been set to {interval} minutes."
+  test_draw_prompt: "§aPlease enter the 5-digit winning number in chat. You have 10 seconds."
+  draw_prompt: "§aPlease enter the new time in minutes in chat. You have 10 seconds."
+  jackpot_prompt: "§aPlease enter the new jackpot value in chat. You have 10 seconds."
+  ticket_price_prompt: "§aPlease enter the new ticket price in chat. You have 10 seconds."
+  autofill_prompt: "§aPlease enter the jackpot autofill value in chat. You have 10 seconds."
+  max_tickets_prompt: "§aPlease enter the maximum tickets per player (0 = unlimited). You have 10 seconds."
+  max_tickets_set: "§aMax tickets set to {value}."
+  max_tickets_reached: "§cYou cannot buy more tickets (max: {max})."
+
+# Animation Texts
+animation:
+  draw_title: "§eLottery Draw!"
+  draw_subtitle: "§7The winning numbers are being drawn..."
+  test_draw_title: "§eTest Draw!"
+  test_draw_subtitle: "§7The winning numbers are being drawn..."
+  draw_result_title: "§6Lottery Result"
+  test_draw_result_title: "§6Test Result"
+  draw_action_bar: "§6Draw: §f{numbers}"
+  test_draw_action_bar: "§6Test Draw: §f{numbers}"
+

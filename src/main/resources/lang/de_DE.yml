@@ -1,0 +1,133 @@
+# GUI-Titel
+gui:
+  main: "§6§lLotto"
+  ticket: "§6§lDeine Tickets - Seite {page}"
+  draw_history: "§6§lZiehungshistorie - Seite {page}"
+  winners: "§6§lLetzte Gewinner - Seite {page}"
+  admin: "§4§lAdmin Menü"
+  player_tickets: "§6§lSpieler Tickets - Seite {page}"
+  player_ticket_detail: "§6§lTickets von {player} - Seite {page}"
+
+# Button-Titel und -Lore
+button:
+  buy_ticket:
+    title: "§a§lTicket kaufen"
+    lore:
+      - "§7Klicke, um ein Ticket zu kaufen (§a{ticket_price}$§7)"
+    lotto_status: "§7Lotto-Status: {lotto_status}"
+  my_tickets:
+    title: "§e§lDeine Tickets"
+    lore:
+      - "§7Klicke, um deine Tickets zu sehen"
+  balance:
+    title: "§b§lDein Kontostand"
+    lore:
+      - "§7Aktueller Kontostand: §a{balance}$"
+  last_win:
+    title: "§b§lLetzte Gewinnzahlen"
+    lore:
+      - "§7Klicke für die Ziehungshistorie"
+  last_winners:
+    title: "§6§lLetzte Gewinner"
+    lore:
+      - "§7Klicke, um die letzten Gewinner zu sehen"
+  jackpot:
+    title: "§6§lHauptgewinn"
+    lore:
+      - "§7Aktueller Pot: §6{jackpot}$"
+  admin:
+    title: "§4§lAdmin Menü"
+  close:
+    title: "§c§lSchließen"
+  back:
+    title: "§c§lZurück"
+  previous_page:
+    title: "§a§lVorherige Seite"
+  next_page:
+    title: "§a§lNächste Seite"
+  lotto_test:
+    title: "§e§lLottotest"
+  lotto_draw:
+    title: "§c§lLottodraw"
+  auto_draw_toggle:
+    title_on: "§a§lAuto Lottodraw: AN"
+    title_off: "§c§lAuto Lottodraw: AUS"
+  auto_draw_time:
+    title: "§6§lAuto Lottodraw Zeit"
+    lore:
+      - "§7Aktuelle Zeit: §e{interval} Minuten"
+  player_tickets:
+    title: "§6§lSpieler Tickets"
+    lore:
+      - "§7Klicke, um alle Spieler Tickets zu sehen"
+  delete_all_tickets:
+    title: "§c§lAlle Spieler Tickets löschen"
+  delete_win_numbers:
+    title: "§b§lLotto Gewinnzahlen löschen"
+  delete_winners:
+    title: "§e§lLotto letzte Gewinner löschen"
+  set_jackpot:
+    title: "§6§lJackpot ändern"
+    lore:
+      - "§7Aktueller Jackpot: §e{current_pot}$"
+  set_ticket_price:
+    title: "§6§lTicketpreis setzen"
+    lore:
+      - "§7Aktueller Preis: §e{ticket_price}$"
+  set_jackpot_autofill:
+    title: "§6§lJackpot Autofill"
+    lore:
+      - "§7Aktueller Autofill: §e{autofill}$"
+  rollback_toggle:
+    title_on: "§a§lRollback: AN"
+    title_off: "§c§lRollback: AUS"
+  ticket:
+    title: "§a§lTicket {number}"
+    lore:
+      numbers: "§7Zahlen: §e{numbers}"
+      delete: "§c§lKlicke zum Löschen"
+  set_max_tickets:
+    title: "§6§lMaximale Tickets setzen"
+    lore:
+      - "§7Aktuell: {current_limit}"
+
+# Chat-Nachrichten
+message:
+  no_tickets: "§cEs gibt keine Tickets zum Ziehen!"
+  no_draw_yet: "Noch keine Ziehung"
+  ticket_purchased: "§aTicket gekauft! §7§o({ticket_price}$ wurden von deinem Konto abgebucht) §aDeine Lottozahlen: §e{numbers}"
+  win_notification: "§aGlückwunsch! Du hast §e{payout}$ §agewonnen! Deine Gewinnzahlen: §e{numbers}"
+  not_enough_money: "§cDu hast nicht genug Geld für ein Ticket!"
+  invalid_input: "§cUngültige Eingabe. Bitte gib eine gültige Zahl ein."
+  ticket_deleted: "§aTicket gelöscht."
+  all_tickets_deleted: "§aAlle Spieler Tickets wurden gelöscht."
+  win_numbers_deleted: "§aDie letzten Gewinnzahlen wurden gelöscht."
+  winners_deleted: "§aDie letzten Gewinner wurden gelöscht."
+  auto_draw_enabled: "§aAuto Lottodraw wurde §aaktiviert."
+  auto_draw_disabled: "§aAuto Lottodraw wurde §cdeaktiviert."
+  rollback_enabled: "§aRollback wurde §aaktiviert."
+  rollback_disabled: "§aRollback wurde §cdeaktiviert."
+  jackpot_set: "§aJackpot wurde auf §e{amount}$ §agesetzt. (Aktueller Jackpot: §e{current_pot}$§a)"
+  ticket_price_set: "§aTicketpreis wurde auf {price}$ gesetzt."
+  autofill_set: "§aJackpot Autofill wurde auf §e{amount}$ §agesetzt."
+  draw_time_set: "§aAuto Lottodraw Zeit wurde auf {interval} Minuten gesetzt."
+  test_draw_prompt: "§aBitte gib die 5-stellige Gewinnzahl in den Chat ein. Du hast 10 Sekunden Zeit."
+  draw_prompt: "§aBitte gib die neue Zeit in Minuten in den Chat ein. Du hast 10 Sekunden Zeit."
+  jackpot_prompt: "§aBitte gib den neuen Jackpot-Wert in den Chat ein. Du hast 10 Sekunden Zeit."
+  ticket_price_prompt: "§aBitte gib den neuen Ticketpreis in den Chat ein. Du hast 10 Sekunden Zeit."
+  autofill_prompt: "§aBitte gib den Jackpot-Autofill-Wert in den Chat ein. Du hast 10 Sekunden Zeit."
+  max_tickets_prompt: "§aBitte gib die maximale Anzahl Tickets pro Spieler ein (0 = unbegrenzt). Du hast 10 Sekunden."
+  max_tickets_set: "§aMaximale Tickets wurden auf {value} gesetzt."
+  max_tickets_reached: "§cDu kannst keine weiteren Tickets kaufen (Max: {max})."
+
+# Animationstexte
+animation:
+  draw_title: "§eLotto-Ziehung!"
+  draw_subtitle: "§7Die Gewinnzahlen werden gezogen..."
+  test_draw_title: "§eTest-Ziehung!"
+  test_draw_subtitle: "§7Die Gewinnzahlen werden gezogen..."
+  draw_result_title: "§6Lotto-Ergebnis"
+  test_draw_result_title: "§6Test-Ergebnis"
+  draw_action_bar: "§6Ziehung: §f{numbers}"
+  test_draw_action_bar: "§6Test-Ziehung: §f{numbers}"
+
